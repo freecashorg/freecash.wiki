@@ -4,18 +4,22 @@
 
 有三种⽅法安装FCH全节点：
 
-1.下载已编译好的可执⾏⽂件
-⽬前仅有win64平台
-在https://github.com/freecashorg/freecash/releases 的不同版本下Asserts中点击下载 
-或者在此处下载：https://download.sign.cash/freecash-1.0.2-win64.zip
+1.
+下载已编译好的可执⾏⽂件,⽬前仅有win64平台在https://github.com/freecashorg/freecash/releases的不同版本下Asserts中点击下载 
+或者在此处下载：
+https://download.sign.cash/freecash-1.0.2-win64.zip
 
 2.下载源码编译
+
 源码:https://github.com/freecashorg/freecash/ 按照编译⽂档，在不同平台进⾏编译。
-启动⽅式： cd ./src ./freecashd -connect=ip 更多 启动参数参考官⽅⽂档 或 ./freecashd -help
+启动⽅式：
+cd ./src 
+./freecashd -connect=ip 
+更多启动参数参考官⽅⽂档 或 ./freecashd -help
 
 3.下载docker镜像安装
-3.1 windows系统安装虚拟机VMware（Linux/Mac系统或已安装可略
-过）
+
+3.1 windows系统安装虚拟机VMware（Linux/Mac系统或已安装可略过）
 新建Linux Centos7虚拟机 Centos7 镜像下载http://mirrors.aliyun.com/centos/7/isos/x86_64/（建议选择完整版）
 选择带GUI的服务器，有完善的图形界⾯便于操作。
 3.2 安装docker
@@ -27,9 +31,11 @@
 若连接失败则添加国内阿⾥云镜像加速器重新安装：
 #编辑⽂件 添加国内服务器 vim /etc/docker/daemon.json    
 #按“i” 粘贴
-{  "registry-mirrors": ["https://r9xxm8z8.mirror.aliyuncs.com"], 
+ {
+  "registry-mirrors": ["https://r9xxm8z8.mirror.aliyuncs.com"], 
  "insecure-registries": ["172.16.213.38:5000"],
- "live-restore": true  } 
+ "live-restore": true  
+ } 
 # 粘贴完按esc输⼊：wq保存退出 
 #重启docker服务 systemctl restart docker  
 #查看docker运⾏状态 systemctl status docker  
