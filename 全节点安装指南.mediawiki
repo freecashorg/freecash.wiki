@@ -10,6 +10,7 @@ https://github.com/freecashorg/freecash/releases
 的不同版本下Asserts中点击下载 
 或者在此处下载：
 https://download.sign.cash/freecash-1.0.2-win64.zip
+如果运行qt客户端需要把run.bat里面的-testnet去掉
 
 2.下载源码编译
 
