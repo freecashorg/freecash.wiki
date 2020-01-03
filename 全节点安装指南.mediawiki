@@ -103,8 +103,7 @@ windows环境下，如果VM Centos虚拟机拖拽复制zip⽂件有问题，请�
 第⼀次链接，需同步区块，当“blocks”显示的区块⾼度与Freecash.info浏览器最新区块⾼度 相同时，同步完成，可以正常使⽤了。
 
 3.10 常⽤命令
-
-      查询区块链信息 getblockchaininfo      
+      查询区块链信息 getblockchaininfo      
       查询节点信息  getpeerinfo       
       启动/中⽌挖矿 setgenerate true/false       
       查询钱包信息  getwalletinfo       
