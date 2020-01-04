@@ -9,8 +9,8 @@
 https://github.com/freecashorg/freecash/releases
 的不同版本下Asserts中点击下载 
 或者在此处下载：
-https://download.sign.cash/freecash-1.0.2-win64.zip
-如果运行qt客户端需要把run.bat里面的-testnet去掉
+https://download.sign.cash/freecash-1.0.3-win64.zip
+
 
 2.下载源码编译
 
@@ -68,11 +68,11 @@ sudo sh get-docker.sh --mirror Aliyun
 4.
 #验证docker服务是否启动成功 sudo docker run hello-world
 3.3 下载FCH镜像文件安装全节点
-下载地址： https://download.sign.cash/fc_miner_docker_1.0.2.zip
+下载地址： https://download.sign.cash/fc_miner_docker_1.0.3.zip
 1）将下载的zip文件放置在任意路径
 windows环境下，如果VM Centos虚拟机拖拽复制zip⽂件有问题，请设置虚拟机与win的共享 ⽂件   
 2）在该路径下执行以下命令安装：
- unzip  fc_miner_docker_1.0.2.zip cd fc_miner_1.0.2 ./install.sh   
+ unzip  fc_miner_docker_1.0.3.zip cd fc_miner_1.0.3 ./install.sh   
 3）指定要连接的节点： 由于FCH的固定节点、DNSSeed还没有，⽬前需要⼿⼯指定⾄少⼀个节点IP，⽅法为：
 在安装路径下找到⽂件：create_fc_miner.sh ⽤纯⽂本编辑器打开该⽂件
 找到第25⾏中的 “-connect=” ，将“=”后⾯的IP修改为你需要连接的IP；若要连多个IP 则添 加多个“-connect=ip”即可。
